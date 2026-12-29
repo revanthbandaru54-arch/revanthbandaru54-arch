@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Bandaru Revanth — F1 Pit-Lane Telemetry Engineering Banner">
+  <defs>
+    <pattern id="carbonWeave" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#0A0A0A" />
+      <path d="M0 0 L8 0 L8 8 L0 8 Z M8 8 L16 8 L16 16 L8 16 Z" fill="#121316" fill-opacity="0.72" />
+      <path d="M0 8 L8 0 M8 16 L16 8" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1" />
+    </pattern>
+    <pattern id="speedGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0 L0 0 0 48" fill="none" stroke="#FFFFFF" stroke-opacity="0.03" stroke-width="1" />
+    </pattern>
+    <radialGradient id="crimsonGlow" cx="84%" cy="18%" r="52%">
+      <stop offset="0%" stop-color="#E60000" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#E60000" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0A0A0A" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="amberGlow" cx="14%" cy="88%" r="44%">
+      <stop offset="0%" stop-color="#FF9900" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0A0A0A" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="topAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E60000" />
+      <stop offset="38%" stop-color="#FF9900" />
+      <stop offset="72%" stop-color="#FF9900" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#2A2D35" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="crimsonAmberGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF1A1A" />
+      <stop offset="52%" stop-color="#E60000" />
+      <stop offset="100%" stop-color="#FF9900" />
+    </linearGradient>
+    <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1198" height="318" rx="18" />
+    </clipPath>
+    <clipPath id="rpmClip">
+      <rect x="39" y="192" width="1122" height="12" rx="3" />
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .display { font-family: 'Rajdhani', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+      .sans { font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+      @keyframes pulseRed {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.32; }
+      }
+      @keyframes pulseGreen {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.42; }
+      }
+      @keyframes rpmSweep {
+        0% { transform: translateX(-220px); }
+        100% { transform: translateX(1220px); }
+      }
+      .led-red { animation: pulseRed 1.6s ease-in-out infinite; }
+      .led-green { animation: pulseGreen 2.1s ease-in-out infinite; }
+      .rpm-sweep { animation: rpmSweep 3.2s linear infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="320" fill="url(#carbonWeave)" />
+    <rect width="1200" height="320" fill="url(#speedGrid)" />
+    <rect width="1200" height="320" fill="url(#crimsonGlow)" />
+    <rect width="1200" height="320" fill="url(#amberGlow)" />
+    <rect x="0" y="0" width="1200" height="3.5" fill="url(#topAccent)" />
+
+    <!-- Subtle pit-lane diagonal racing accents -->
+    <line x1="955" y1="0" x2="1085" y2="320" stroke="#E60000" stroke-opacity="0.08" stroke-width="2" />
+    <line x1="985" y1="0" x2="1115" y2="320" stroke="#FFFFFF" stroke-opacity="0.03" stroke-width="1" />
+    <line x1="1030" y1="0" x2="1160" y2="320" stroke="#FF9900" stroke-opacity="0.05" stroke-width="1.5" />
+
+    <!-- Top Telemetry Status Bar -->
+    <rect x="39" y="24" width="388" height="28" rx="14" fill="#14161B" fill-opacity="0.92" stroke="#E60000" stroke-opacity="0.45" />
+    <circle class="led-red" cx="56" cy="38" r="4" fill="#FF1A1A" />
+    <text class="mono" x="68" y="42" font-size="11" font-weight="700" letter-spacing="1.2" fill="#FF4D4D">F1 PIT-LANE PRECISION  |  STATUS: BUILD READY</text>
+
+    <rect x="748" y="24" width="413" height="28" rx="14" fill="#14161B" fill-opacity="0.92" stroke="#2A2D35" />
+    <text class="mono" x="765" y="42" font-size="11" font-weight="500" letter-spacing="1" fill="#9CA3AF">CHASSIS: REVANTH-R1 // GVPCE CSE // 2k26-2k30</text>
+    <circle class="led-green" cx="1097" cy="38" r="3.8" fill="#10B981" />
+    <text class="mono" x="1107" y="42" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#34D399">ONLINE</text>
+
+    <!-- Centerpiece Identity -->
+    <text class="display" x="40" y="122" font-size="60" font-weight="700" letter-spacing="2.5" fill="#FFFFFF">BANDARU <tspan fill="url(#crimsonAmberGrad)">REVANTH</tspan></text>
+    <text class="sans" x="42" y="154" font-size="16.5" font-weight="500" letter-spacing="0.4" fill="#D1D5DB">Systems Engineering  &#8226;  Local-First AI Pipelines  &#8226;  Linux Workflows</text>
+
+    <!-- Right Corner Telemetry Tag -->
+    <rect x="928" y="80" width="233" height="72" rx="12" fill="#14161B" fill-opacity="0.86" stroke="#2A2D35" />
+    <rect x="928" y="80" width="4" height="72" rx="2" fill="#E60000" />
+    <text class="mono" x="946" y="102" font-size="10" font-weight="700" letter-spacing="1.2" fill="#9CA3AF">PRIMARY DIRECTIVE</text>
+    <text class="display" x="946" y="126" font-size="19" font-weight="700" letter-spacing="0.8" fill="#FFFFFF">LOW LATENCY BUILDS</text>
+    <text class="mono" x="946" y="142" font-size="10" fill="#22D3EE">OFFLINE-FIRST &#8226; DETERMINISTIC</text>
+
+    <!-- RPM Scanner Header -->
+    <text class="mono" x="40" y="183" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#9CA3AF">TELEMETRY REV SCANNER</text>
+    <text class="mono" x="1160" y="183" text-anchor="end" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#FF9900">12.5k RPM  //  TURBO ACTIVE</text>
+
+    <!-- 24-Segment LED RPM Shift Bar (x=39..1161, 24 segments width=41 gap=6) -->
+    <rect x="39" y="192" width="1122" height="12" rx="3" fill="#0F1115" stroke="#2A2D35" stroke-width="0.7" />
+    <g clip-path="url(#rpmClip)">
+      <rect x="39" y="192" width="41" height="12" rx="2" fill="#10B981" />
+      <rect x="86" y="192" width="41" height="12" rx="2" fill="#10B981" />
+      <rect x="133" y="192" width="41" height="12" rx="2" fill="#10B981" />
+      <rect x="180" y="192" width="41" height="12" rx="2" fill="#10B981" />
+      <rect x="227" y="192" width="41" height="12" rx="2" fill="#10B981" />
+      <rect x="274" y="192" width="41" height="12" rx="2" fill="#16C486" />
+      <rect x="321" y="192" width="41" height="12" rx="2" fill="#34D399" />
+      <rect x="368" y="192" width="41" height="12" rx="2" fill="#65D672" />
+      <rect x="415" y="192" width="41" height="12" rx="2" fill="#9BD14B" />
+      <rect x="462" y="192" width="41" height="12" rx="2" fill="#C7C229" />
+      <rect x="509" y="192" width="41" height="12" rx="2" fill="#EAB308" />
+      <rect x="556" y="192" width="41" height="12" rx="2" fill="#F59E0B" />
+      <rect x="603" y="192" width="41" height="12" rx="2" fill="#FF9900" />
+      <rect x="650" y="192" width="41" height="12" rx="2" fill="#FF8400" />
+      <rect x="697" y="192" width="41" height="12" rx="2" fill="#FF6B00" />
+      <rect x="744" y="192" width="41" height="12" rx="2" fill="#FF5200" />
+      <rect x="791" y="192" width="41" height="12" rx="2" fill="#F93A00" />
+      <rect x="838" y="192" width="41" height="12" rx="2" fill="#F02400" />
+      <rect x="885" y="192" width="41" height="12" rx="2" fill="#E60000" />
+      <rect x="932" y="192" width="41" height="12" rx="2" fill="#E60000" />
+      <rect x="979" y="192" width="41" height="12" rx="2" fill="#FF1A1A" />
+      <rect x="1026" y="192" width="41" height="12" rx="2" fill="#FF1A1A" />
+      <rect x="1073" y="192" width="41" height="12" rx="2" fill="#FF1A1A" fill-opacity="0.72" />
+      <rect x="1120" y="192" width="41" height="12" rx="2" fill="#FF1A1A" fill-opacity="0.45" />
+      <rect class="rpm-sweep" x="0" y="192" width="200" height="12" fill="url(#sweepGrad)" />
+    </g>
+
+    <!-- Bottom 4 Smoked-Titanium Telemetry Pills (x=40, 324, 608, 892 | w=268 h=58) -->
+    <g>
+      <rect x="40" y="232" width="268" height="60" rx="12" fill="#14161B" fill-opacity="0.92" stroke="#2A2D35" />
+      <rect x="40" y="232" width="268" height="2.5" rx="1.2" fill="#E60000" fill-opacity="0.85" />
+      <circle cx="62" cy="253" r="4" fill="#E60000" />
+      <text class="display" x="74" y="258" font-size="16" font-weight="700" letter-spacing="0.8" fill="#FFFFFF">C++20 &amp; PYTHON</text>
+      <text class="mono" x="74" y="277" font-size="11" fill="#9CA3AF">Systems &amp; Async</text>
+    </g>
+
+    <g>
+      <rect x="324" y="232" width="268" height="60" rx="12" fill="#14161B" fill-opacity="0.92" stroke="#2A2D35" />
+      <rect x="324" y="232" width="268" height="2.5" rx="1.2" fill="#FF9900" fill-opacity="0.85" />
+      <circle cx="346" cy="253" r="4" fill="#FF9900" />
+      <text class="display" x="358" y="258" font-size="16" font-weight="700" letter-spacing="0.8" fill="#FFFFFF">LOCAL LLM / EDGE</text>
+      <text class="mono" x="358" y="277" font-size="11" fill="#9CA3AF">llama.cpp &#183; Ollama &#183; Piper</text>
+    </g>
+
+    <g>
+      <rect x="608" y="232" width="268" height="60" rx="12" fill="#14161B" fill-opacity="0.92" stroke="#2A2D35" />
+      <rect x="608" y="232" width="268" height="2.5" rx="1.2" fill="#22D3EE" fill-opacity="0.85" />
+      <circle cx="630" cy="253" r="4" fill="#22D3EE" />
+      <text class="display" x="642" y="258" font-size="16" font-weight="700" letter-spacing="0.8" fill="#FFFFFF">DESKTOP 3D &amp; VOICE</text>
+      <text class="mono" x="642" y="277" font-size="11" fill="#9CA3AF">Electron &#183; Three.js &#183; VAD</text>
+    </g>
+
+    <g>
+      <rect x="892" y="232" width="268" height="60" rx="12" fill="#14161B" fill-opacity="0.92" stroke="#2A2D35" />
+      <rect x="892" y="232" width="268" height="2.5" rx="1.2" fill="#10B981" fill-opacity="0.85" />
+      <circle cx="914" cy="253" r="4" fill="#10B981" />
+      <text class="display" x="926" y="258" font-size="16" font-weight="700" letter-spacing="0.8" fill="#FFFFFF">VISAKHAPATNAM</text>
+      <text class="mono" x="926" y="277" font-size="11" fill="#9CA3AF">AP, India // GVPCE CSE</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="318" rx="18" fill="none" stroke="#2A2D35" stroke-width="1.5" />
+</svg>
