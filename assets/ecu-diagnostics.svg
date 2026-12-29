@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-label="ECU Diagnostic Telemetry Bench — Technical Engineering Specifications">
+  <defs>
+    <pattern id="ecuCarbon" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#0A0A0A" />
+      <path d="M0 0 L8 0 L8 8 L0 8 Z M8 8 L16 8 L16 16 L8 16 Z" fill="#121316" fill-opacity="0.65" />
+    </pattern>
+    <linearGradient id="barRed" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B91C1C" />
+      <stop offset="65%" stop-color="#E60000" />
+      <stop offset="100%" stop-color="#FF4D4D" />
+    </linearGradient>
+    <linearGradient id="barAmber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D97706" />
+      <stop offset="55%" stop-color="#FF9900" />
+      <stop offset="100%" stop-color="#E60000" />
+    </linearGradient>
+    <linearGradient id="barEmerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="55%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+    <clipPath id="outerClip">
+      <rect x="1" y="1" width="1198" height="308" rx="16" />
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .display { font-family: 'Rajdhani', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+      .sans { font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+      @keyframes blinkDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.3; }
+      }
+      .blink { animation: blinkDot 1.8s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#outerClip)">
+    <rect width="1200" height="310" fill="url(#ecuCarbon)" />
+
+    <!-- Header Strip -->
+    <circle class="blink" cx="32" cy="30" r="4" fill="#E60000" />
+    <text class="mono" x="45" y="34" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#FF4D4D">DIAGNOSTIC TELEMETRY BENCH  //  SENSORS CALIBRATED</text>
+
+    <rect x="868" y="16" width="308" height="26" rx="8" fill="#14161B" stroke="#2A2D35" />
+    <circle cx="885" cy="29" r="3.2" fill="#10B981" />
+    <text class="mono" x="896" y="33" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#D1D5DB">RUNTIME: OPTIMIZED FOR LINUX &amp; C++</text>
+
+    <!-- Card 1: MOD 01 — Systems & Low-Level -->
+    <g>
+      <rect x="24" y="54" width="376" height="218" rx="14" fill="#14161B" stroke="#2A2D35" stroke-width="1.2" />
+      <rect x="24" y="54" width="376" height="3" rx="1.5" fill="url(#barRed)" />
+      <text class="display" x="44" y="83" font-size="18" font-weight="700" letter-spacing="0.8" fill="#FFFFFF">SYSTEMS &amp; LOW-LEVEL</text>
+      <rect x="322" y="66" width="58" height="20" rx="5" fill="#450A0A" stroke="#991B1B" />
+      <text class="mono" x="351" y="80" text-anchor="middle" font-size="10" font-weight="700" fill="#F87171">MOD 01</text>
+      <line x1="44" y1="95" x2="380" y2="95" stroke="#2A2D35" stroke-width="1" />
+
+      <text class="sans" x="44" y="116" font-size="12" font-weight="600" fill="#F3F4F6">C++ (Modern / STL)</text>
+      <text class="mono" x="380" y="116" text-anchor="end" font-size="10" font-weight="700" fill="#F87171">PERFORMANCE</text>
+      <rect x="44" y="122" width="336" height="6" rx="3" fill="#0B0C0F" stroke="#1F2937" stroke-width="0.6" />
+      <rect x="44" y="122" width="309" height="6" rx="3" fill="url(#barRed)" />
+
+      <text class="sans" x="44" y="153" font-size="12" font-weight="600" fill="#F3F4F6">Python (Systems &amp; Async)</text>
+      <text class="mono" x="380" y="153" text-anchor="end" font-size="10" font-weight="700" fill="#F87171">SPEED</text>
+      <rect x="44" y="159" width="336" height="6" rx="3" fill="#0B0C0F" stroke="#1F2937" stroke-width="0.6" />
+      <rect x="44" y="159" width="319" height="6" rx="3" fill="url(#barRed)" />
+
+      <text class="sans" x="44" y="190" font-size="12" font-weight="600" fill="#F3F4F6">Linux Kernel &amp; CLI</text>
+      <text class="mono" x="380" y="190" text-anchor="end" font-size="10" font-weight="700" fill="#F87171">HARDWARE SYNC</text>
+      <rect x="44" y="196" width="336" height="6" rx="3" fill="#0B0C0F" stroke="#1F2937" stroke-width="0.6" />
+      <rect x="44" y="196" width="302" height="6" rx="3" fill="url(#barRed)" />
+
+      <text class="sans" x="44" y="227" font-size="12" font-weight="600" fill="#F3F4F6">TypeScript / Electron</text>
+      <text class="mono" x="380" y="227" text-anchor="end" font-size="10" font-weight="700" fill="#F87171">DESKTOP 3D</text>
+      <rect x="44" y="233" width="336" height="6" rx="3" fill="#0B0C0F" stroke="#1F2937" stroke-width="0.6" />
+      <rect x="44" y="233" width="296" height="6" rx="3" fill="url(#barRed)" />
+
+      <text class="mono" x="44" y="259" font-size="9.5" fill="#9CA3AF">STATUS: LOW LATENCY</text>
+      <text class="mono" x="380" y="259" text-anchor="end" font-size="9.5" font-weight="700" fill="#34D399">VERIFIED</text>
+    </g>
+
+    <!-- Card 2: MOD 02 — AI & Automation -->
+    <g>
+      <rect x="412" y="54" width="376" height="218" rx="14" fill="#14161B" stroke="#2A2D35" stroke-width="1.2" />
+      <rect x="412" y="54" width="376" height="3" rx="1.5" fill="url(#barAmber)" />
+      <text class="display" x="432" y="83" font-size="18" font-weight="700" letter-spacing="0.8" fill="#FFFFFF">AI &amp; AUTOMATION</text>
+      <rect x="710" y="66" width="58" height="20" rx="5" fill="#451A03" stroke="#B45309" />
+      <text class="mono" x="739" y="80" text-anchor="middle" font-size="10" font-weight="700" fill="#FBBF24">MOD 02</text>
+      <line x1="432" y1="95" x2="768" y2="95" stroke="#2A2D35" stroke-width="1" />
+
+      <text class="sans" x="432" y="116" font-size="12" font-weight="600" fill="#F3F4F6">Local LLM (llama.cpp / Ollama)</text>
+      <text class="mono" x="768" y="116" text-anchor="end" font-size="10" font-weight="700" fill="#FBBF24">OFFLINE</text>
+      <rect x="432" y="122" width="336" height="6" rx="3" fill="#0B0C0F" stroke="#1F2937" stroke-width="0.6" />
+      <rect x="432" y="122" width="316" height="6" rx="3" fill="url(#barAmber)" />
+
+      <text class="sans" x="432" y="153" font-size="12" font-weight="600" fill="#F3F4F6">Whisper &amp; Piper ONNX Audio</text>
+      <text class="mono" x="768" y="153" text-anchor="end" font-size="10" font-weight="700" fill="#FBBF24">REAL-TIME</text>
+      <rect x="432" y="159" width="336" height="6" rx="3" fill="#0B0C0F" stroke="#1F2937" stroke-width="0.6" />
+      <rect x="432" y="159" width="306" height="6" rx="3" fill="url(#barAmber)" />
+
+      <text class="sans" x="432" y="190" font-size="12" font-weight="600" fill="#F3F4F6">Vector DBs &amp; Embeddings</text>
+      <text class="mono" x="768" y="190" text-anchor="end" font-size="10" font-weight="700" fill="#FBBF24">PRECISION</text>
+      <rect x="432" y="196" width="336" height="6" rx="3" fill="#0B0C0F" stroke="#1F2937" stroke-width="0.6" />
+      <rect x="432" y="196" width="296" height="6" rx="3" fill="url(#barAmber)" />
+
+      <text class="sans" x="432" y="227" font-size="12" font-weight="600" fill="#F3F4F6">Edge Inference (Vulkan / WASM)</text>
+      <text class="mono" x="768" y="227" text-anchor="end" font-size="10" font-weight="700" fill="#FBBF24">COMPACT</text>
+      <rect x="432" y="233" width="336" height="6" rx="3" fill="#0B0C0F" stroke="#1F2937" stroke-width="0.6" />
+      <rect x="432" y="233" width="302" height="6" rx="3" fill="url(#barAmber)" />
+
+      <text class="mono" x="432" y="259" font-size="9.5" fill="#9CA3AF">STATUS: LOCAL-FIRST</text>
+      <text class="mono" x="768" y="259" text-anchor="end" font-size="9.5" font-weight="700" fill="#34D399">VERIFIED</text>
+    </g>
+
+    <!-- Card 3: MOD 03 — Tooling & Infra -->
+    <g>
+      <rect x="800" y="54" width="376" height="218" rx="14" fill="#14161B" stroke="#2A2D35" stroke-width="1.2" />
+      <rect x="800" y="54" width="376" height="3" rx="1.5" fill="url(#barEmerald)" />
+      <text class="display" x="820" y="83" font-size="18" font-weight="700" letter-spacing="0.8" fill="#FFFFFF">TOOLING &amp; INFRA</text>
+      <rect x="1098" y="66" width="58" height="20" rx="5" fill="#064E3B" stroke="#047857" />
+      <text class="mono" x="1127" y="80" text-anchor="middle" font-size="10" font-weight="700" fill="#34D399">MOD 03</text>
+      <line x1="820" y1="95" x2="1156" y2="95" stroke="#2A2D35" stroke-width="1" />
+
+      <text class="sans" x="820" y="116" font-size="12" font-weight="600" fill="#F3F4F6">FastAPI &amp; WebSockets</text>
+      <text class="mono" x="1156" y="116" text-anchor="end" font-size="10" font-weight="700" fill="#22D3EE">API LAYER</text>
+      <rect x="820" y="122" width="336" height="6" rx="3" fill="#0B0C0F" stroke="#1F2937" stroke-width="0.6" />
+      <rect x="820" y="122" width="309" height="6" rx="3" fill="url(#barEmerald)" />
+
+      <text class="sans" x="820" y="153" font-size="12" font-weight="600" fill="#F3F4F6">Three.js &amp; WebGL 3D</text>
+      <text class="mono" x="1156" y="153" text-anchor="end" font-size="10" font-weight="700" fill="#22D3EE">60FPS RIG</text>
+      <rect x="820" y="159" width="336" height="6" rx="3" fill="#0B0C0F" stroke="#1F2937" stroke-width="0.6" />
+      <rect x="820" y="159" width="296" height="6" rx="3" fill="url(#barEmerald)" />
+
+      <text class="sans" x="820" y="190" font-size="12" font-weight="600" fill="#F3F4F6">Git / GitHub Actions CI</text>
+      <text class="mono" x="1156" y="190" text-anchor="end" font-size="10" font-weight="700" fill="#34D399">DEVOPS</text>
+      <rect x="820" y="196" width="336" height="6" rx="3" fill="#0B0C0F" stroke="#1F2937" stroke-width="0.6" />
+      <rect x="820" y="196" width="302" height="6" rx="3" fill="url(#barEmerald)" />
+
+      <text class="sans" x="820" y="227" font-size="12" font-weight="600" fill="#F3F4F6">Docker &amp; Shell Scripting</text>
+      <text class="mono" x="1156" y="227" text-anchor="end" font-size="10" font-weight="700" fill="#34D399">ISOLATION</text>
+      <rect x="820" y="233" width="336" height="6" rx="3" fill="#0B0C0F" stroke="#1F2937" stroke-width="0.6" />
+      <rect x="820" y="233" width="289" height="6" rx="3" fill="url(#barEmerald)" />
+
+      <text class="mono" x="820" y="259" font-size="9.5" fill="#9CA3AF">STATUS: DEPLOY READY</text>
+      <text class="mono" x="1156" y="259" text-anchor="end" font-size="9.5" font-weight="700" fill="#34D399">VERIFIED</text>
+    </g>
+
+    <!-- Bottom Diagnostic Status Line -->
+    <text class="mono" x="28" y="294" font-size="10.5" font-weight="600" letter-spacing="1.1" fill="#6B7280">ECU DIAGNOSTICS: ALL CHANNELS NOMINAL</text>
+    <text class="mono" x="1172" y="294" text-anchor="end" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#10B981">VERIFIED</text>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="308" rx="16" fill="none" stroke="#2A2D35" stroke-width="1.5" />
+</svg>
