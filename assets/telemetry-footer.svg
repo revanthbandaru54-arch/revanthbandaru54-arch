@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="68" viewBox="0 0 1200 68" role="img" aria-label="Bandaru Revanth — Telemetry Footer">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes pulseFooter {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .pulse-dot { animation: pulseFooter 2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="66" rx="12" fill="#0E1014" stroke="#2A2D35" stroke-width="1.4" />
+
+  <!-- Left Identity -->
+  <circle cx="28" cy="34" r="3.5" fill="#E60000" />
+  <text class="mono" x="42" y="38" font-size="11" font-weight="600" letter-spacing="0.8" fill="#D1D5DB">BANDARU REVANTH  <tspan fill="#4B5563">|</tspan>  GVP COLLEGE OF ENGINEERING  <tspan fill="#4B5563">|</tspan>  DEPT: CSE</text>
+
+  <!-- Center Gear Indicator Pill -->
+  <rect x="526" y="16" width="290" height="36" rx="18" fill="#08090C" stroke="#2A2D35" />
+  <text class="mono" x="546" y="38" font-size="11" font-weight="700" letter-spacing="0.8" fill="#E60000">GEAR 1 &gt; ACTIVE</text>
+  <g fill="#FFFFFF" fill-opacity="0.22">
+    <rect x="658" y="29" width="2" height="10" />
+    <rect x="664" y="29" width="2" height="10" />
+    <rect x="670" y="29" width="2" height="10" />
+    <rect x="676" y="29" width="2" height="10" />
+    <rect x="682" y="29" width="2" height="10" />
+    <rect x="688" y="29" width="2" height="10" />
+    <rect x="694" y="29" width="2" height="10" />
+    <rect x="700" y="29" width="2" height="10" />
+  </g>
+  <text class="mono" x="712" y="38" font-size="11" font-weight="700" letter-spacing="0.8" fill="#FFFFFF">TURBO: ACTIVE</text>
+
+  <!-- Right Log Status -->
+  <circle class="pulse-dot" cx="944" cy="34" r="3.5" fill="#10B981" />
+  <text class="mono" x="958" y="38" font-size="11" font-weight="600" letter-spacing="0.9" fill="#9CA3AF">ALL TELEMETRY LOGGED  //  2026</text>
+</svg>
